@@ -3,7 +3,7 @@ This wiki will be a combination user guide and technical document for The Oracle
 ## User management
 The user management commands focus on updating personal information for a user, such as their timezone, Battle.Net tag, and registration with the bot.
 
-[User Guide](/commands/user-management-guide) | [Technical Guide](/commands/user-management-tech)
+[User Guide](commands/user-management-guide) | [Technical Guide](commands/user-management-tech)
 
 ## Event management
 The event management commands are used to create, schedule, and administer events.  The event admin (defaults to the creator) can kick, cancel, and mark events as complete.
