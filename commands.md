@@ -86,8 +86,9 @@ The full list of commands for the bot is as follows:
 (Admin) - Mark the specified event as complete.  Once complete an event can have a Raid Report link set by the event admin.
 
 ***
-### !report | !rr `raidID`
-`raidID`: The raidID of an event.   
+### !report | !rr `raidID` `url`
+`raidID`: The raidID of an event.  
+`url`: A raid.report URL.  
 (Admin) - Set the Raid Report URL of a completed event.
 
 ***
