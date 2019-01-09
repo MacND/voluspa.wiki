@@ -6,39 +6,60 @@ The full list of commands for the bot is as follows:
 #### !die
 (Owner) Logs the bot out.  You must update the `ownerId` field in `config.json` to your own Discord ID.
 
-#### !raidinfo (parameter: shortCode)
-(All) Get detailed information on the specified raid.  Providing no parameters will list all available raid short codes.  
+#### !raidinfo (event shortcode)
+(All) Get detailed information on the specified raid.  Providing no parameters will list all available raid shortcodes.  
 
-#### !register
+#### !register (BattleNet tag, timezone string)
+(All) Register with the bot.  Users must provide their Battle.Net tag (including # discriminator) and a tz database formatted timezone.
 
-#### !timezone | !tz
+#### !timezone | !tz (timezone)
+<sub>timezone: TZ database compliant string</sub>  
+(Registered Users) Update your timezone.  To view suitable timezones, [click here](https://github.com/MacND/the-oracle-engine/blob/master/timezones.json).
 
-#### !battlenet | !bnet
+#### !battlenet | !bnet (BattleNet tag)
+(Registered Users) Update your Battle.Net username.
 
-#### !userinfo
+#### !userinfo (Username)
+<sub>Username: Discord username without discriminator</sub>  
+(All) Get detailed information on a user, or view your own information if no username is provided.
 
 #### !refresh
+(Owner) Pull the latest information from the database.
 
-#### !make
+#### !make (shortcode)
+(Registered Users) Create a new event.  You will be provided with a joincode that you'll use to administer the event.
 
-#### !schedule
+#### !schedule (joincode, Day, 24HR time)
+(Admin) Set the start time and date of an event.  The time provided will be in your own timezone and converted to UTC automatically.
 
-#### !fireteam
+#### !fireteam (joincode)
+(All) Show all fireteam members for an event.
 
-#### !join
+#### !join (joincode)
+(Registered Users) Join an event.
 
-#### !leave
+#### !leave (joincode)
+(Registered Users) Remove yourself from an event.
 
-#### !kick
+#### !kick (joincode, username)
+(Admin) Forcably remove a user from an event.
 
-#### !admin
+#### !admin (joincode, username)
+<sub>joincode: The joincode of an event you're the admin of</sub>  
+<sub>Username: Discord username without discriminator</sub>  
+(Admin) Make another fireteam member the admin of the specified event.
 
 #### !cancel
+(Admin)
 
 #### !finish
+(Admin)
 
 #### !report | !rr
+(Admin)
 
 #### !next
+(All) Show the next 3 scheduled events.  Times are displayed in your local timezone if registered, or UTC if not.
 
 #### !history
+(All) Show the last 3 completed events.  Times are displayed in your local timezone if registered, or UTC if not.
