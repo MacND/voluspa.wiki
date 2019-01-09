@@ -9,6 +9,7 @@ The full list of commands for the bot is as follows:
 
 ***
 ### !raidinfo `shortcode`
+`shortcode`: The shortcode of a Raid.  
 (All) - Get detailed information on the specified raid.  Providing no parameters will list all available raid shortcodes.  
 
 ***
