@@ -6,21 +6,21 @@ The full list of commands for the bot is as follows:
 #### !die
 (Owner) Logs the bot out.  You must update the `ownerId` field in `config.json` to your own Discord ID.
 
-#### !raidinfo (event shortcode)
+#### !raidinfo (shortcode)
 (All) Get detailed information on the specified raid.  Providing no parameters will list all available raid shortcodes.  
 
 #### !register (BattleNet tag, timezone string)
 (All) Register with the bot.  Users must provide their Battle.Net tag (including # discriminator) and a tz database formatted timezone.
 
-#### !timezone | !tz (timezone)
-<sub>timezone: TZ database compliant string</sub>  
+#### !timezone | !tz (Timezone)
+`timezone`: TZ database compliant string
 (Registered Users) Update your timezone.  To view suitable timezones, [click here](https://github.com/MacND/the-oracle-engine/blob/master/timezones.json).
 
 #### !battlenet | !bnet (BattleNet tag)
 (Registered Users) Update your Battle.Net username.
 
 #### !userinfo (Username)
-<sub>Username: Discord username without discriminator</sub>  
+`Username`: Discord username without discriminator  
 (All) Get detailed information on a user, or view your own information if no username is provided.
 
 #### !refresh
@@ -44,9 +44,9 @@ The full list of commands for the bot is as follows:
 #### !kick (joincode, username)
 (Admin) Forcably remove a user from an event.
 
-#### !admin (joincode, username)
-<sub>joincode: The joincode of an event you're the admin of</sub>  
-<sub>Username: Discord username without discriminator</sub>  
+#### !admin `joincode` `username`
+`joincode`: The joincode of an event you're the admin of  
+`Username`: Discord username without discriminator  
 (Admin) Make another fireteam member the admin of the specified event.
 
 #### !cancel
