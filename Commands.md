@@ -17,7 +17,7 @@ The full list of commands for the bot is as follows:
 
 
 #### !timezone | !tz (Timezone)
-`timezone`: TZ database compliant string
+`timezone`: TZ database compliant string.
 (Registered Users) - Update your timezone.  To view suitable timezones, [click here](https://github.com/MacND/the-oracle-engine/blob/master/timezones.json).
 
 
@@ -26,7 +26,7 @@ The full list of commands for the bot is as follows:
 
 
 #### !userinfo (Username)
-`Username`: Discord username without discriminator  
+`Username`: Discord username without discriminator.  
 (All) - Get detailed information on a user, or view your own information if no username is provided.
 
 
@@ -59,21 +59,24 @@ The full list of commands for the bot is as follows:
 
 
 #### !admin `joincode` `username`
-`joincode`: The joincode of an event you're the admin of  
-`Username`: Discord username without discriminator  
+`joincode`: The joincode of an event you're the admin of.  
+`Username`: Discord username without discriminator.  
 (Admin) - Make another fireteam member the admin of the specified event.
 
 
-#### !cancel
-(Admin)
+#### !cancel `joincode`
+`joincode`: The joincode of an event you're the admin of.  
+(Admin) - Cancel the specified event and disband the fireteam.  You cannot cancel a completed event.
 
 
-#### !finish
-(Admin)
+#### !finish `joincode`
+`joincode`: The joincode of an event you're the admin of.  
+(Admin) - Mark the specified event as complete.  Once complete an event can have a Raid Report link set by the event admin.
 
 
-#### !report | !rr
-(Admin)
+#### !report | !rr `joincode`
+`joincode`: The joincode of an event you're the admin of.  
+(Admin) - Set the Raid Report URL of a completed event.
 
 
 #### !next
